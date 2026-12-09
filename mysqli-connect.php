@@ -4,7 +4,7 @@ $conn = mysqli_connect(
     "localhost",
     "root",
     "",
-    "users_auth"
+    "user_auth"
 );
 
 if (!$conn) {

@@ -13,7 +13,7 @@ if(!isset($_SESSION['username'])) {
 </head>
 <body>
     <h2>Dashboard</h2>
-    <p>Welcome, <?php echo $_SESSION['username']; ?>!</p>
-    <a href="logout.php">Logout</a>
+    <p>Welcome, <?php echo htmlspecialchars_decode($_SESSION['username']); ?>!</p>
+    <p><a href="logout.php">Logout</a></p>
 </body>
 </html>

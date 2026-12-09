@@ -1,4 +1,7 @@
 <?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
 session_start();
 // Check if user is already logged in, redirect to dashboard
 if(isset($_SESSION['username'])) {
@@ -9,16 +12,6 @@ if(isset($_SESSION['username'])) {
 
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    // 1. Get username and password from $_POST
-    // 2. Connect to DB (mysqli_connect)
-    // 3. Prepare a query to select user by username
-    // 4. Execute query and get result
-    // 5. If user exists, get the stored password_hash
-    // 6. Use password_verify() to check if submitted password matches the hash
-    // 7. If it matches:
-    // - Set $_SESSION['username'] = $username;
-    // - Redirect to dashboard.php
-    // 8. Else, set $error = "Invalid username or password.";
     
     $username = $_POST['username'];
     $password = $_POST['password'];
@@ -31,6 +24,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
          FROM users
          WHERE username = ?"
 );
+
+//     // Used for testing
+//     if (!stmt) {
+//         die(mysqli_error($conn));
+//     }
     
     mysqli_stmt_bind_param($stmt, "s", $username);
     mysqli_stmt_execute($stmt);
@@ -59,7 +57,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 	<h2>Login</h2>
 	<?php if(!empty($error)) echo "<p style='color:red;'>$error</p>"; ?>
 	<form method="POST" action="">
-		Username: <input type="text" name="username" value="<?php echo htmlspecialchars($username ?? '')?>" required><br><br>
+		Username: <input type="text" name="username" value="<?php echo htmlspecialchars($username ?? '');?>" required><br><br>
 		Password: <input type="password" name="password" required><br><br>
 		<input type="submit" value="Login">
 	</form>
