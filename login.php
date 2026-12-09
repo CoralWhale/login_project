@@ -51,15 +51,18 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <!DOCTYPE html>
 <html>
 <head>
+	<link rel="stylesheet" href="style.css">
 	<title>Login</title>
 </head>
 <body>
-	<h2>Login</h2>
-	<?php if(!empty($error)) echo "<p style='color:red;'>$error</p>"; ?>
-	<form method="POST" action="">
-		Username: <input type="text" name="username" value="<?php echo htmlspecialchars($username ?? '');?>" required><br><br>
-		Password: <input type="password" name="password" required><br><br>
-		<input type="submit" value="Login">
-	</form>
+	<div class="container">
+    	<h2>Login</h2>
+    	<?php if(!empty($error)) echo "<p style='color:red;'>$error</p>"; ?>
+    	<form method="POST" action="">
+    		Username: <input type="text" name="username" value="<?php echo htmlspecialchars($username ?? '');?>" required><br><br>
+    		Password: <input type="password" name="password" required><br><br>
+    		<input type="submit" value="Login">
+    	</form>
+	</div>
 </body>
 </html>

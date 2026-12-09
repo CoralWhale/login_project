@@ -9,11 +9,14 @@ if(!isset($_SESSION['username'])) {
 <!DOCTYPE html>
 <html>
 <head>
+	<link rel="stylesheet" href="style.css">
 	<title>Dashboard</title>
 </head>
 <body>
-    <h2>Dashboard</h2>
-    <p>Welcome, <?php echo htmlspecialchars_decode($_SESSION['username']); ?>!</p>
-    <p><a href="logout.php">Logout</a></p>
+	<div class="container">
+        <h2>Dashboard</h2>
+        <p>Welcome, <?php echo htmlspecialchars_decode($_SESSION['username']); ?>!</p>
+        <p><a href="logout.php">Logout</a></p>
+    </div>
 </body>
 </html>
