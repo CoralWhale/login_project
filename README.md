@@ -1,24 +1,20 @@
-# login_project
-Simple Login web application - Based in PHP
-
-
-# 🔐 PHP Login System
+# 🔐 PHP Login System – login_project
 
 A simple user authentication system built with PHP, MySQL, and XAMPP. Users can securely log in using hashed passwords, access a protected dashboard, and log out using session management.
 
 ---
 
-## Table of Contents
+## 📖 Table of Contents
 
-- [Features](#-features)
-- [Technologies Used](#-technologies-used)
-- [Database Schema](#-database-schema)
-- [Authentication Workflow](#-authentication-workflow)
-- [Installation](#installation)
-- [Attributions](#attributions)
-- [Test Credentials](#test-credentials)
-- [Reflection](#reflection)
-- [Project Structure](#-project-structure)
+- [📋 Features](#-features)
+- [🛠 Technologies Used](#-technologies-used)
+- [🗄 Database Schema](#-database-schema)
+- [🔑 Authentication Workflow](#-authentication-workflow)
+- [🚀 Installation](#-installation)
+- [🎓 Attributions](#-attributions)
+- [🧪 Test Credentials](#-test-credentials)
+- [📝 Reflection](#-reflection)
+- [📁 Project Structure](#-project-structure)
 
 ---
 
@@ -61,26 +57,12 @@ CREATE TABLE users (
 
 ## 🔑 Authentication Workflow
 
-Login Page
-     ↓
-User Enters Credentials
-     ↓
-Database Validation
-     ↓
-password_verify()
-     ↓
-Session Created
-     ↓
-Dashboard Access
-     ↓
-Logout
-     ↓
-Session Destroyed
+Login Page -> User Enters Credentials -> Database Validation -> password_verify() -> Session Created -> Dashboard Access -> Logout -> Session Destroyed
 
 ---
 
 
-## Installation
+## 🚀 Installation
 1. Install XAMPP full stack
 2. Start Apache Web Server and MySQL Database
 3. Copy the project folder into: 'htdocs'
@@ -105,19 +87,19 @@ Session Destroyed
 
 ---
 
-## Attributions
+## 🎓 Attributions
 - Developer: Avery Mitchell
 - MUID Number: 903033145
 
 ---
 
-## Test Credentials
+## 🧪 Test Credentials
 - Username: CoralWhale
 - Password: DrawstringNap!5654
 
 ---
 
-## Reflection
+## 📝 Reflection
 I learned a lot doing this login_project. Prior to this project, I had never worked with PHP, HTML, CSS or a full stack implementation. I have some experience with MySQL previously in a databases course and some personal projects. So, most of this project was a large learning process for me. It was interesting to see how all of the technologies worked together in concert to produce a product that none of the technologies could do on their own. One of the most challenging parts for me was just figuring out how to get everything initially setup. The XAMPP setup was relatively straightforward. However, since I had never worked with PHP before, it was difficult to create a password hash for my test user. However, after getting a grasp on PHP syntax I was able to generate the password hash and get it inserted. Overall it was a fun experience and something I will undoubtedly reference down the line.  
 
 ---
