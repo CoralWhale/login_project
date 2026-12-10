@@ -74,11 +74,9 @@ Login Page -> User Enters Credentials -> Database Validation -> password_verify(
     2 - username (VARCHAR(50), UNIQUE)
     3 - password_hash (VARCHAR(255))
     ```
-8. Insert a test user using the test credentials found below.
-      ```php
-      <?php
-      echo password_hash("your_plain_text_password", PASSWORD_DEFAULT);
-      ?>
+8. Insert a test user using this SQL query and test credentials found near the bottom of the README.
+      ```sql
+    INSERT INTO `users` (`username`, `password_hash`) VALUES ('test_username_here', 'your_hashed_password_here');
       ```
 8. To get the hashed password, create a temporary PHP file in your htdocs folder
     (e.g., hash.php) containing the code below. Run it once by visiting http://localhost/hash.php, then copy the
