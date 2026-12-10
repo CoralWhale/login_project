@@ -63,26 +63,31 @@ Login Page -> User Enters Credentials -> Database Validation -> password_verify(
 
 
 ## 🚀 Installation
-1. Install XAMPP full stack
-2. Start Apache Web Server and MySQL Database
-3. Copy the project folder into: 'htdocs'
+1. Install XAMPP full stack from https://www.apachefriends.org/
+2. Start Apache Web Server and MySQL Database in XAMPP Control Panel
+3. Copy the repository project folder into: 'htdocs' XAMPP folder
 4. Open a browser and go to localhost/phpMyAdmin
 5. Create a database called 'user_auth'
-6. Inside the database create a table called 'users' with the following columns: id (INT, PRIMARY KEY, AUTO_INCREMENT), username (VARCHAR(50), UNIQUE), password_hash (VARCHAR(255)).
-7. Insert a test user using the test credentials found below.
-  ```php
-  <?php
-  echo password_hash("your_plain_text_password", PASSWORD_DEFAULT);
-  ?>
-  ```
+6. Inside the database create a table called 'users' with the following columns:
+    ```text
+    1 - id (INT, PRIMARY KEY, AUTO_INCREMENT)
+    2 - username (VARCHAR(50), UNIQUE)
+    3 - password_hash (VARCHAR(255))
+    ```
+8. Insert a test user using the test credentials found below.
+      ```php
+      <?php
+      echo password_hash("your_plain_text_password", PASSWORD_DEFAULT);
+      ?>
+      ```
 8. To get the hashed password, create a temporary PHP file in your htdocs folder
-    (e.g., hash.php) with this code. Run it once by visiting http://localhost/hash.php, then copy the
+    (e.g., hash.php) containing the code below. Run it once by visiting http://localhost/hash.php, then copy the
     hash and delete the file for security.
-  ```php
-  <?php
-  echo password_hash("your_plain_text_password", PASSWORD_DEFAULT);
-  ?>
-  ```
+      ```php
+      <?php
+      echo password_hash("your_plain_text_password", PASSWORD_DEFAULT);
+      ?>
+      ```
 9. Go to http://localhost/login_project/login.php to verify the login_project is working correctly.
 
 ---
