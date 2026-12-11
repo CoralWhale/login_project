@@ -94,7 +94,6 @@ Login Page -> User Enters Credentials -> Database Validation -> password_verify(
 
 ## 📼 Video Demo
 
-- GitHub Video Link: https:/github.com/CoralWhale/login_project/demo_video
 - YouTube Link: https://youtu.be/XuqzvZNgbGw
 
 ---
