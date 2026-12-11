@@ -11,6 +11,7 @@ A simple user authentication system built with PHP, MySQL, and XAMPP. Users can 
 - [🗄 Database Schema](#-database-schema)
 - [🔑 Authentication Workflow](#-authentication-workflow)
 - [🚀 Installation](#-installation)
+- [📼 Video Demo](#-video-demo)
 - [🎓 Attributions](#-attributions)
 - [🧪 Test Credentials](#-test-credentials)
 - [📝 Reflection](#-reflection)
@@ -63,6 +64,7 @@ Login Page -> User Enters Credentials -> Database Validation -> password_verify(
 
 
 ## 🚀 Installation
+
 1. Install XAMPP full stack from https://www.apachefriends.org/
 2. Start Apache Web Server and MySQL Database in XAMPP Control Panel
 3. Copy the repository project folder into: 'htdocs' XAMPP folder
@@ -87,6 +89,13 @@ Login Page -> User Enters Credentials -> Database Validation -> password_verify(
       ?>
       ```
 9. Go to http://localhost/login_project/login.php to verify the login_project is working correctly.
+
+---
+
+## 📼 Video Demo
+
+- GitHub Video Link: https:/github.com/CoralWhale/login_project/demo_video
+- YouTube Link: https://youtu.be/XuqzvZNgbGw
 
 ---
 
